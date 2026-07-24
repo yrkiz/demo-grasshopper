@@ -20,7 +20,7 @@ const io = new IntersectionObserver((entries) => {
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 // ---- 3. Booking form → WhatsApp ------------------------------------------
-const WHATSAPP_NUMBER = "60115396727";
+const WHATSAPP_NUMBER = "601153936727";
 
 const form = document.getElementById('bookForm');
 form.addEventListener('submit', function (e) {
