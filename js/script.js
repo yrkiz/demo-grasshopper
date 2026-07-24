@@ -40,7 +40,7 @@ form.addEventListener('submit', function (e) {
   const val = id => (document.getElementById(id).value || '').trim();
   const line = (label, v) => v ? `${label}: ${v}\n` : '';
 
-  let msg = `Hi GrassHopper! 🌱 I'd like to book a service.\n\n`;
+  let msg = `Hi GrassHopper! I'd like to book a service.\n\n`;
   msg += line('Name', val('bf-name'));
   msg += line('Phone', val('bf-phone'));
   msg += line('Service', val('bf-service'));
